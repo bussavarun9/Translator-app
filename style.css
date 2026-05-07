@@ -1,0 +1,165 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+}
+
+/* Main container */
+.container {
+  max-width: 700px;
+  width: 100%;
+  padding: 30px;
+  background: #0b1220;
+  border-radius: 1rem;
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.4);
+}
+
+/* Wrapper */
+.wrapper {
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* TEXT BOX SECTION (INPUT + OUTPUT SEPARATE) */
+.text-input {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Both textareas */
+.text-input textarea {
+  width: 100%;
+  height: 200px;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 18px;
+  padding: 15px;
+  background: #0f172a;
+  color: #fff;
+}
+
+/* Input box */
+.from-text {
+  border-bottom: 2px solid #1e3a8a;
+}
+
+/* Output box */
+.to-text {
+  background: #0b1220;
+  border-top: 2px solid #1e3a8a;
+}
+
+/* Placeholder */
+.text-input textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* CONTROLS */
+.controls,
+li,
+.icons,
+.icons ion-icon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.controls {
+  list-style: none;
+  padding: 12px 15px;
+  border-top: 1px solid #1e293b;
+  background: #0b1220;
+}
+
+.controls .row {
+  width: 45%;
+}
+
+.controls .row select {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 16px;
+}
+
+/* Icons */
+.controls .row .icons ion-icon {
+  width: 45px;
+  font-size: 1.6rem;
+  color: #60a5fa;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.controls .row.from .icons {
+  border-right: 1px solid #1e293b;
+  padding-right: 10px;
+}
+
+.controls .row.to .icons {
+  border-left: 1px solid #1e293b;
+  padding-left: 10px;
+}
+
+/* Exchange icon */
+.controls .exchange {
+  font-size: 1.8rem;
+  color: #60a5fa;
+  cursor: pointer;
+}
+
+/* Button */
+.container button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: white;
+  background: #2563eb;
+  transition: 0.3s;
+}
+
+.container button:hover {
+  background: #1d4ed8;
+}
+
+/* click animation */
+.controls ion-icon:active {
+  transform: scale(0.9);
+}
+
+/* RESPONSIVE */
+@media (max-width: 660px) {
+  .container {
+    padding: 20px;
+  }
+
+  .controls {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .controls .row {
+    width: 100%;
+  }
+
+  .text-input textarea {
+    height: 180px;
+  }
+}
