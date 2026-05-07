@@ -39,7 +39,7 @@ Translator-App/
 
 ## 🚀 Live Demo
 
-👉  https://bussavarun9.github.io/translator-app/
+👉  https://bussavarun9.github.io/Translator-app/
 
 ---
 
