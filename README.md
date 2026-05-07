@@ -43,6 +43,12 @@ Translator-App/
 
 ---
 
+# 📸 App Preview
+
+![Translator App Screenshot](screenshot.png)
+
+---
+
 ## 💡 Future Improvements
 
 - Auto language detection
@@ -82,3 +88,5 @@ If you want next upgrade, I can also:
 - 🚀 Help you fix GitHub Pages link issue
 
 Just tell 👍
+
+
